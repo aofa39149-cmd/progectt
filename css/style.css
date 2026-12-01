@@ -1,0 +1,18 @@
+body {
+  background-color: #f2f4f7;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+h1 {
+  font-weight: 700;
+  color: #1a2a4a;
+}
+.card {
+  border: none;
+  border-radius: 15px;
+}
+#studentsListDiv .student-item {
+  background: #eef2ff;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+}
